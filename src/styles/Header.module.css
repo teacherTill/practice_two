@@ -1,0 +1,13 @@
+.darkHead {
+  background: #000;
+  color: white;
+}
+.lightHead {
+  background: #fff;
+  color: black;
+}
+.themeSwitcherLight {
+}
+
+.themeSwitcherDark {
+}
